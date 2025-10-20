@@ -84,7 +84,11 @@ void hyundai_common_cruise_state_check(const bool cruise_engaged) {
     if (!cruise_engaged) {
       controls_allowed = true;
     }
-    //cruise_engaged_prev = cruise_engaged;
+
+    if (!cruise_engaged) {
+      controls_allowed = true;
+    }
+    cruise_engaged_prev = cruise_engaged;
   }
 }
 
